@@ -9,3 +9,10 @@ output/
 output*/
 data
 temp_*
+# AMD ROCm port additions
+CLAUDE.md
+**/CLAUDE.md
+.claude/
+.claude_*
+*.prehip
+*.hip.o
